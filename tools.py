@@ -1,10 +1,7 @@
 import os, re
-
-from crewai.tools import tool
-from firecrawl import FirecrawlApp, ScrapeOptions
+from firecrawl import FirecrawlApp, V1ScrapeOptions as ScrapeOptions
 
 
-@tool
 def web_search_tool(query: str):
     """
     Web Search Tool.
@@ -47,3 +44,10 @@ def web_search_tool(query: str):
         cleaned_chunks.append(cleaned_result)
 
     return cleaned_chunks
+
+
+def save_report_to_md(content: str) -> str:
+    """Save report content to report.md file."""
+    with open("report.md", "w") as f:
+        f.write(content)
+    return "report.md"

@@ -10,6 +10,7 @@ dependencies = [
     "autogen-ext[openai]>=0.7.2",
     "firecrawl-py>=2.16.5",
     "python-dotenv>=1.1.1",
+    "crewai[tools]>=0.152.0",
 ]
 
 [dependency-groups]
